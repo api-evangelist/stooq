@@ -107,11 +107,12 @@ Postman and Open Collection request collections.
 
 - [Stooq Historical Data Q API](https://apis.io/collections/stooq/open-stooq-q-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Stooq — jsonschema rules](https://apis.io/rules/stooq/stooq-jsonschema-spectral-rules/)
+- [Stooq API Rules](https://apis.io/rules/stooq/stooq-rules/)
 
 #### Security (1)
 
@@ -146,18 +147,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 57.2 |
+| Contract quality | 62.3 |
 | Contract governance | 23.5 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 23.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -180,8 +181,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Securities & Market Data
+**Regulatory alignment 10.2** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stooq/](https://apis.io/providers/stooq/).
 
